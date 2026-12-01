@@ -4,6 +4,8 @@
 
 这是电脑上的本地工具，不是在手机网页中检查 PPT。需要 **Python 3.9+**；不需要安装演示软件、第三方 Python 依赖、SkillHub 或克隆仓库。也可交给能访问本地文件、运行命令的 WorkBuddy 等 AI 助手。
 
+**还没开始或卡住了？[先申请一次免费文字协助](ppt-task-help.md)。** 只需描述自己的任务，不需要先运行工具或上传原稿；入口需要 GitHub 登录、内容公开。
+
 ## 1. 下载并解压
 
 [下载 PPT 任务包 0.1.1](https://github.com/po-et/workbuddy-skills/releases/download/task-kits-v0.1.1/pptx-making-task-kit-0.1.1.zip)，内含 PPT 技能 **0.1.3**、检查脚本和两份合成样例。[发布页与校验和](https://github.com/po-et/workbuddy-skills/releases/tag/task-kits-v0.1.1)可核对来源。

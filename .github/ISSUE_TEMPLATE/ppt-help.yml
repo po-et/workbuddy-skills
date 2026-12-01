@@ -1,0 +1,29 @@
+name: 请协助我完成一次 PPT 字号检查
+description: 还没下载、不会运行或看不懂报告，都可以先说具体任务
+title: "[PPT 任务协助] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        这是免费的文字协助入口，需要 GitHub 登录，内容会公开。
+        先描述任务即可，不需要先下载或跑通工具。请勿上传内部 PPT、原文、个人信息或凭据。
+        我们先判断检查能否帮上忙，再协助运行或解释结果；不承诺自动改稿、完整排版检查或即时响应。
+  - type: textarea
+    id: task
+    attributes:
+      label: 你要完成什么，哪一步需要帮助？
+      description: 一两句话即可；说明是否已有自己的 PPTX、想确认什么。不需要提供文件内容。
+      placeholder: 我这周要做技术分享，已经有 PPTX，想找出可能太小的文字，还没有运行工具。
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: 电脑环境和运行情况（可选）
+      placeholder: 如 Windows / macOS；还未下载 / 有 Python / 用 WorkBuddy / 已有报告
+  - type: checkboxes
+    id: feedback
+    attributes:
+      label: 反馈意愿（可选，不影响获得帮助）
+      options:
+        - label: 完成这一次任务后，我愿意在本帖说一句有没有完成、是否有用。

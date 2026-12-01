@@ -6,7 +6,9 @@
 
 每周要做汇报、培训或技术分享？用现有 `.pptx` 找出小字号、定位字号来源，并列出仍需人工核对的未知项。工具只读原件；在电脑上用 Python 3.9+ 运行，无需安装 SkillHub。它不检查重叠、裁切或最终投影效果。
 
-**[从自己的 PPT 开始](docs/ppt-first-task.md)** · [直接下载任务包](https://github.com/po-et/workbuddy-skills/releases/download/task-kits-v0.1.1/pptx-making-task-kit-0.1.1.zip) · 开发者可选[两个接口环境的响应差分](taskkits/api-diff-test.md)。
+**[请协助我检查自己的 PPT](docs/ppt-task-help.md)** · [自己运行：下载与步骤](docs/ppt-first-task.md) · 开发者可选[两个接口环境的响应差分](taskkits/api-diff-test.md)。
+
+还没下载、不会运行或看不懂报告，都可以先描述自己的任务。免费文字协助先确认工具是否适合，再协助运行和理解结果；入口需要 GitHub 登录、内容公开，不要求上传原稿，不承诺即时响应。
 
 用完只需自愿告诉我们：检查了什么、完成没有、哪里卡住。[简短反馈](https://github.com/po-et/workbuddy-skills/issues/new?template=first-task.yml)需要 GitHub 登录，不需要上传原文件。若后来用在另一份真实任务中，欢迎补充那次结果；试用、完成和再次使用分别记录。
 
